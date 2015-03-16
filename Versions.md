@@ -10,7 +10,7 @@ The latest version of the OWL ontology of PAV is always available from the **PAV
 |:--------------|:-------------------------|:------------------|
 | http://purl.org/pav/ | http://purl.org/pav/2.3 | http://purl.org/pav/2.3/html |
 
-## Versioning ##
+## Semantic Versioning ##
 
 PAV follows the [Semantic versioning](http://semver.org/) rules. In particular, for say v2.1.0, we consider that:
   * The _major_ number (2.x.x) will increase if a change is breaking (such as removing or renaming a term). This will typically mean a new namespace.
