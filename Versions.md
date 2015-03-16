@@ -17,6 +17,8 @@ PAV follows the [Semantic versioning](http://semver.org/) rules. In particular, 
   * The _minor_ number (x.1.x) will increase if a change is non-breaking, but adds new functionality (such as a new term or OWL import)
   * The _patch_ number (x.x.0) will increase if a change is a superficial bug-fix, such as changing typos or avoiding broken links.
 
+## Versions and changes
+
 See the list of [releases](https://github.com/pav-ontology/pav/releases) for all versions and their changelog, which includes the `versionIRI` links.
 
 ## Example of import ##
