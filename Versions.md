@@ -42,6 +42,6 @@ Please note that the namespace is always http://purl.org/pav/ no matter which ve
 
 You may want to **owl:imports** either the namespace, http://purl.org/pav/, to always get the latest version (2.x.x), or a particular (minor or patch) `versionIRI`, as above, in order to lock down the version.
 
-Note that for compatibility reasons (and limitation at GitHub hosting), http://purl.org/pav/ returns the OWL as RDF/XML, but with `Content-Type: application/xml` in order to present a human-readable version (by XSLT) for browsers accessing the namespace URI. Some OWL tools might not accept this media type, in such cases the versionIRI like http://purl.org/pav/2.1 should be used instead.
+Note that for compatibility reasons (and limitation at GitHub hosting), http://purl.org/pav/ returns the OWL as RDF/XML, but with `Content-Type: application/xml` in order to present a human-readable version (by XSLT) for browsers accessing the namespace URI. Some OWL tools might not accept this media type, in such cases the versionIRI like http://purl.org/pav/2.3 should be used instead.
 
 The `versionIRI` stated in the OWL files always return the latest patch version (ie. http://purl.org/pav/2.1 might serve 2.1.2) - the idea being that for most cases you would want patch updates.
