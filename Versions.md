@@ -4,15 +4,17 @@ The latest version of the OWL ontology of PAV is always available from the **PAV
 |:------------------------|:------------------|
 | http://purl.org/pav/ | http://purl.org/pav/html |
 
-> **Tip**: You can link to every term in the documentation, e.g:
-> 
-> http://purl.org/pav/html#http://purl.org/pav/hasVersion
-
 **Current version** (v2.3):
 
 | **Namespace** | **versionIRI** / **OWL** | **Documentation** |
 |:--------------|:-------------------------|:------------------|
 | http://purl.org/pav/ | http://purl.org/pav/2.3 | http://purl.org/pav/2.3/html |
+
+> **Tip**: You can link to every term in the documentation, e.g:
+> 
+> http://purl.org/pav/html#http://purl.org/pav/hasVersion
+
+
 
 ## Semantic Versioning ##
 
