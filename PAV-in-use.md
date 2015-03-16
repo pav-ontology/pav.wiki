@@ -1,0 +1,21 @@
+# PAV in use
+
+This page does not constitute any endorsement or recommendation of the below items.
+Feel free to add your usage of PAV to this list. 
+
+## Vocabularies referencing PAV
+
+* [SWAN ontology](http://www.w3.org/TR/hcls-swan/) (PAV 1.2)
+* 
+
+## Standards/recommendations referencing PAV
+* [RO bundle](https://w3id.org/bundle/#provenance)
+* [Dataset Descriptions: HCLS Community Profile](http://www.w3.org/2001/sw/hcls/notes/hcls-dataset/)
+* [Dataset Descriptions for the Open Pharmacological Space](http://www.openphacts.org/specs/datadesc/)
+* [ORE User Guide - Resource Map Implementation in JSON-LD](http://www.openarchives.org/ore/jsonld)
+
+## Applications using PAV
+* [VOID editor](http://voideditor.cs.man.ac.uk/)
+
+## Datasets using PAV
+* [OpenPHACTS VOID descriptors](http://data.openphacts.org/1.4/rdf/void/)
