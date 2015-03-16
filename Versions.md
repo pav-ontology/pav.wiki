@@ -10,10 +10,7 @@ The latest version of the OWL ontology of PAV is always available from the **PAV
 |:--------------|:-------------------------|:------------------|
 | http://purl.org/pav/ | http://purl.org/pav/2.3 | http://purl.org/pav/2.3/html |
 
-<div class="alert alert-info" role="alert">
-<span class="glyphicon glyphicon-info-sign" aria-hidden="true"></span>
-**Tip**: You can mint a URI for each term in the documentation: http://purl.org/pav/2.3/html#http://purl.org/pav/hasVersion
-</div>
+> **Tip**: You can mint a URI for each term in the documentation: http://purl.org/pav/2.3/html#http://purl.org/pav/hasVersion
 
 
 ## Semantic Versioning ##
