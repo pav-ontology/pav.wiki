@@ -9,11 +9,15 @@ Paolo Ciccarese, Stian Soiland-Reyes, Khalid Belhajjame, Alasdair JG Gray, Carol
     
 Aldo Lipani, Florina Piroi, Linda Andersson, Allan Hanbury (2014):
 **An Information Retrieval Ontology for Information Retrieval Nanopublications**
-*Information Access Evaluation. Multilinguality, Multimodality, and Interaction
+*Information Access Evaluation. Multilinguality, Multimodality, and Interaction.
 Lecture Notes in Computer Science* **8685**:44-49 
 [doi:10.1007/978-3-319-11382-1_5](http://dx.doi.org/10.1007/978-3-319-11382-1_5)
 
-Paolo Ciccarese, Marco Ocana, Tim Clark (
+Syed Ahmad Chan Bukhari, Michael Krauthammer, Christopher Baker (2014):
+[SEBI: An Architecture for Biomedical Image Discovery, Interoperability and Reusability Based on Semantic Enrichment](http://ceur-ws.org/Vol-1320/paper_8.pdf)
+*SWAT4LS 2014: Semantic Web Applications and Tools for Life Sciences* CEUR-WS **1320**(8)
+
+Paolo Ciccarese, Marco Ocana, Tim Clark (2012):
 [**Open semantic annotation of scientific publications using DOMEO**](http://www.jbiomedsem.com/content/3/S1/S1)
 *Journal of Biomedical Semantics 2012*, 3(Suppl 1):S1  
 [doi:10.1186/2041-1480-3-S1-S1](http://dx.doi.org/10.1186/2041-1480-3-S1-S1)
@@ -26,6 +30,10 @@ Paolo Ciccarese, Marco Ocana, Leyla Jael Garcia Castro, Sudeshna Das, Tim Clark 
 [**An open annotation ontology for science on web 3.0**](http://www.jbiomedsem.com/content/2/S2/S4).
 *Journal of Biomedical Semantics* 2011, **2**(Suppl 2):S4 
 [doi:10.1186/2041-1480-2-S2-S4](http://dx.doi.org/10.1186/2041-1480-2-S2-S4)
+
+Satya S. Sahoo (2011):
+[**Towards Desiderata for Provenance Ontologies in Biomedicine**](http://ceur-ws.org/Vol-833/paper45.pdf)
+*ICBO-2011: International Conference on Biomedical Ontology*. CEUR-WS **833**(45)
 
 Paolo Ciccarese, Elizabeth Wu, Gwen Wong, Marco Ocana, June Kinoshita, Alan Ruttenberg, Tim Clark (2008):
 [**The SWAN biomedical discourse ontology**](http://www.j-biomed-inform.com/article/S1532-0464%2808%2900058-0/abstract).
