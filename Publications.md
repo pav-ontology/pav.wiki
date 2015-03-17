@@ -14,11 +14,11 @@ Lecture Notes in Computer Science* **8685**:44-49
 [doi:10.1007/978-3-319-11382-1_5](http://dx.doi.org/10.1007/978-3-319-11382-1_5)
 
 Syed Ahmad Chan Bukhari, Michael Krauthammer, Christopher Baker (2014):
-[SEBI: An Architecture for Biomedical Image Discovery, Interoperability and Reusability Based on Semantic Enrichment](http://ceur-ws.org/Vol-1320/paper_8.pdf)
+[**SEBI: An Architecture for Biomedical Image Discovery, Interoperability and Reusability Based on Semantic Enrichment**](http://ceur-ws.org/Vol-1320/paper_8.pdf)
 *SWAT4LS 2014: Semantic Web Applications and Tools for Life Sciences* CEUR-WS **1320**(8)
 
 Soumia Melzi, Clement Jonquet (2014):
-[Representing NCBO Annotator results in standard RDF with the Annotation Ontology](http://ceur-ws.org/Vol-1320/paper_10.pdf)
+[**Representing NCBO Annotator results in standard RDF with the Annotation Ontology**](http://ceur-ws.org/Vol-1320/paper_10.pdf)
 *SWAT4LS 2014: Semantic Web Applications and Tools for Life Sciences* CEUR-WS **1320**(10)
 
 Paolo Ciccarese, Marco Ocana, Tim Clark (2012):
