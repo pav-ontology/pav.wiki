@@ -19,7 +19,7 @@ Syed Ahmad Chan Bukhari, Michael Krauthammer, Christopher Baker (2014):
 
 Paolo Ciccarese, Marco Ocana, Tim Clark (2012):
 [**Open semantic annotation of scientific publications using DOMEO**](http://www.jbiomedsem.com/content/3/S1/S1)
-*Journal of Biomedical Semantics 2012*, 3(Suppl 1):S1  
+*Journal of Biomedical Semantics 2012*, 3(Suppl 1):S1 
 [doi:10.1186/2041-1480-3-S1-S1](http://dx.doi.org/10.1186/2041-1480-3-S1-S1)
 
 Paolo Ciccarese, Marco Ocana, Tim Clark (2012):
