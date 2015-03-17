@@ -8,7 +8,7 @@ Paolo Ciccarese, Stian Soiland-Reyes, Khalid Belhajjame, Alasdair JG Gray, Carol
 ## Publications referencing PAV
     
 Aldo Lipani, Florina Piroi, Linda Andersson, Allan Hanbury (2014):
-**An Information Retrieval Ontology for Information Retrieval Nanopublications**
+[**An Information Retrieval Ontology for Information Retrieval Nanopublications**](https://www.researchgate.net/publication/267403015_An_Information_Retrieval_Ontology_for_Information_Retrieval_Nanopublications)
 *Information Access Evaluation. Multilinguality, Multimodality, and Interaction.
 Lecture Notes in Computer Science* **8685**:44-49 
 [doi:10.1007/978-3-319-11382-1_5](http://dx.doi.org/10.1007/978-3-319-11382-1_5)
