@@ -25,6 +25,7 @@ Feel free to add your usage of PAV to this list.
 * [Apache Taverna](http://taverna.incubator.apache.org/)
 
 ## Datasets using PAV
+* [EBI RDF datasets](https://www.ebi.ac.uk/rdf/documentation/provenance) (e.g. Chembl)
 * [PubChemRDF](http://pubchem.ncbi.nlm.nih.gov/rdf/)
 * [OpenPHACTS VOID descriptors](http://data.openphacts.org/1.4/rdf/void/)
  
