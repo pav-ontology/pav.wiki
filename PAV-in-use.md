@@ -7,6 +7,7 @@ Feel free to add your usage of PAV to this list.
 
 * [SWAN ontology](http://www.w3.org/TR/hcls-swan/) (PAV 1.2)
 * [Annotation Ontology](https://code.google.com/p/annotation-ontology/)
+* [Linked Data for Libraries](https://www.ld4l.org/) (under development)
 
 
 
