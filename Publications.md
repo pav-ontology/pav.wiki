@@ -1,8 +1,8 @@
 ## Citation
 
-Paolo Ciccarese, Stian Soiland-Reyes, Khalid Belhajjame, Alasdair JG Gray, Carole Goble, Tim Clark (2013):
-[**PAV ontology: Provenance, Authoring and Versioning**](http://www.jbiomedsem.com/content/4/1/37).
-*Journal of Biomedical Semantics* 2013, **4**:37. 
+Paolo Ciccarese, Stian Soiland-Reyes, Khalid Belhajjame, Alasdair JG Gray, Carole Goble, Tim Clark (2013): 
+[**PAV ontology: Provenance, Authoring and Versioning**](http://www.jbiomedsem.com/content/4/1/37). 
+*Journal of Biomedical Semantics* 2013, **4**:37.  
 [doi:10.1186/2041-1480-4-37](http://dx.doi.org/10.1186/2041-1480-4-37)
 
 ## Publications referencing PAV
