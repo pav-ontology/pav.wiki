@@ -6,6 +6,8 @@ Feel free to add your usage of PAV to this list.
 ## Vocabularies referencing PAV
 
 * [SWAN ontology](http://www.w3.org/TR/hcls-swan/) (PAV 1.2)
+* [Annotation Ontology](https://code.google.com/p/annotation-ontology/)
+
 
 
 ## Standards/recommendations referencing PAV
