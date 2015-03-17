@@ -17,6 +17,10 @@ Syed Ahmad Chan Bukhari, Michael Krauthammer, Christopher Baker (2014):
 [SEBI: An Architecture for Biomedical Image Discovery, Interoperability and Reusability Based on Semantic Enrichment](http://ceur-ws.org/Vol-1320/paper_8.pdf)
 *SWAT4LS 2014: Semantic Web Applications and Tools for Life Sciences* CEUR-WS **1320**(8)
 
+Soumia Melzi, Clement Jonquet (2014):
+[Representing NCBO Annotator results in standard RDF with the Annotation Ontology](http://ceur-ws.org/Vol-1320/paper_10.pdf)
+*SWAT4LS 2014: Semantic Web Applications and Tools for Life Sciences* CEUR-WS **1320**(10)
+
 Paolo Ciccarese, Marco Ocana, Tim Clark (2012):
 [**Open semantic annotation of scientific publications using DOMEO**](http://www.jbiomedsem.com/content/3/S1/S1)
 *Journal of Biomedical Semantics 2012*, 3(Suppl 1):S1 
