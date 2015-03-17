@@ -20,7 +20,7 @@ PAV is a lightweight ontology for tracking **Provenance, Authoring and Versionin
   * [PAV documentation](http://purl.org/pav/html): http://purl.org/pav/html
   * PAV paper: [doi:10.1186/2041-1480-4-37](http://dx.doi.org/10.1186/2041-1480-4-37)
   * [Versions](Versions.md)
-  * Support: [PAV Google Group](https://groups.google.com/d/forum/pav-ontology)
+  * Support: [PAV Google Group](https://groups.google.com/d/forum/pav-ontology), [issues](https://github.com/pav-ontology/pav/issues)
 
 ## Overview ##
 
