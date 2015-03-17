@@ -39,5 +39,5 @@ Paolo Ciccarese, Elizabeth Wu, Gwen Wong, Marco Ocana, June Kinoshita, Alan Rutt
 [**The SWAN biomedical discourse ontology**](http://www.j-biomed-inform.com/article/S1532-0464%2808%2900058-0/abstract).
 *Journal of Biomedical Informatics* 2008, **41**(5):739-751.    
 [doi:10.1016/j.jbi.2008.04.010](http://dx.doi.org/10.1016/j.jbi.2008.04.010) 
-([pubMed:18583197](http://www.ncbi.nlm.nih.gov/pubmed/18583197)) 
+
    
