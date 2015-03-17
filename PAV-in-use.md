@@ -13,6 +13,7 @@ Feel free to add your usage of PAV to this list.
 * [Dataset Descriptions: HCLS Community Profile](http://www.w3.org/2001/sw/hcls/notes/hcls-dataset/)
 * [Dataset Descriptions for the Open Pharmacological Space](http://www.openphacts.org/specs/datadesc/)
 * [ORE User Guide - Resource Map Implementation in JSON-LD](http://www.openarchives.org/ore/jsonld)
+* [Nanopublication Guidelines](http://nanopub.org/guidelines/working_draft/)
 
 ## Applications using PAV
 * [VOID editor](http://voideditor.cs.man.ac.uk/)
