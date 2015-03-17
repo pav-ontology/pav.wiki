@@ -6,10 +6,16 @@ Paolo Ciccarese, Stian Soiland-Reyes, Khalid Belhajjame, Alasdair JG Gray, Carol
 [doi:10.1186/2041-1480-4-37](http://dx.doi.org/10.1186/2041-1480-4-37)
 
 ## Publications referencing PAV
-    
+
+
+Colin Batchelor, Christian Y. A. Brenninkmeijer, Christine Chichester, Mark Davies, Daniela Digles, Ian Dunlop, Chris T. Evelo, Anna Gaulton, Carole Goble, Alasdair J. G. Gray, Paul Groth, Lee Harland, Karen Karapetyan, Antonis Loizou, John P. Overington, Steve Pettifer, Jon Steele, Robert Stevens, Valery Tkachenko, Andra Waagmeester, Antony Williams, Egon L. Willighagen (2014): 
+[**Scientific Lenses to Support Multiple Views over Linked Chemistry Data**](https://github.com/lidingpku/iswc2014/raw/master/paper/87960097-scientific-lenses-to-support-multiple-views-over-linked-chemistry-data.pdf).
+*The Semantic Web – ISWC 2014, Lecture Notes in Computer Science* **8796**:98-113
+[doi:10.1007/978-3-319-11964-9_7](http://dx.doi.org/10.1007/978-3-319-11964-9_7)
+
 Aldo Lipani, Florina Piroi, Linda Andersson, Allan Hanbury (2014):
 [**An Information Retrieval Ontology for Information Retrieval Nanopublications**](https://www.researchgate.net/publication/267403015_An_Information_Retrieval_Ontology_for_Information_Retrieval_Nanopublications)
-*Information Access Evaluation. Multilinguality, Multimodality, and Interaction.
+*Information Access Evaluation. Multilinguality, Multimodality, and Interaction,
 Lecture Notes in Computer Science* **8685**:44-49 
 [doi:10.1007/978-3-319-11382-1_5](http://dx.doi.org/10.1007/978-3-319-11382-1_5)
 
@@ -38,6 +44,11 @@ Paolo Ciccarese, Marco Ocana, Leyla Jael Garcia Castro, Sudeshna Das, Tim Clark 
 Satya S. Sahoo (2011):
 [**Towards Desiderata for Provenance Ontologies in Biomedicine**](http://ceur-ws.org/Vol-833/paper45.pdf)
 *ICBO-2011: International Conference on Biomedical Ontology*. CEUR-WS **833**(45)
+
+David Kuilman, Martin Ruck (2011):
+[**Satellites, the Elsevier Format for Ancillary Information to Scientific Journals and Books**](http://dcpapers.dublincore.org/pubs/article/view/3636)
+*DC-2011--The Hague Proceedings*
+
 
 Paolo Ciccarese, Elizabeth Wu, Gwen Wong, Marco Ocana, June Kinoshita, Alan Ruttenberg, Tim Clark (2008):
 [**The SWAN biomedical discourse ontology**](http://www.j-biomed-inform.com/article/S1532-0464%2808%2900058-0/abstract).
