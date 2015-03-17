@@ -16,7 +16,12 @@ Feel free to add your usage of PAV to this list.
 * [Nanopublication Guidelines](http://nanopub.org/guidelines/working_draft/)
 
 ## Applications using PAV
+* [Domeo](http://www.annotationframework.org/)
+* [Annotopia](https://github.com/Annotopia/Annotopia)
 * [VOID editor](http://voideditor.cs.man.ac.uk/)
+* [Apache Taverna](http://taverna.incubator.apache.org/)
 
 ## Datasets using PAV
+* [PubChemRDF](http://pubchem.ncbi.nlm.nih.gov/rdf/)
 * [OpenPHACTS VOID descriptors](http://data.openphacts.org/1.4/rdf/void/)
+ 
