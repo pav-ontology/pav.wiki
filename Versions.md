@@ -45,3 +45,11 @@ You may want to **owl:imports** either the namespace, http://purl.org/pav/, to a
 Note that for compatibility reasons (and limitation at GitHub hosting), http://purl.org/pav/ returns the OWL as RDF/XML, but with `Content-Type: application/xml` in order to present a human-readable version (by XSLT) for browsers accessing the namespace URI. Some OWL tools might not accept this media type, in such cases the versionIRI like http://purl.org/pav/2.3 should be used instead.
 
 The `versionIRI` stated in the OWL files always return the latest patch version (ie. http://purl.org/pav/2.1 might serve 2.1.2) - the idea being that for most cases you would want patch updates.
+
+## Backwards compatibility
+
+
+PAV 2 is based on [PAV 1.2](https://github.com/pav-ontology/pav/tree/1.2), but in a new namespace ( http://purl.org/pav/ ). Terms that are backwards-compatible with 1.2 are indicated in the PAV 2.x ontology using `owl:equivalentProperty`.
+
+The ontology IRI `http://purl.org/pav/` always resolve to the latest version of PAV 2. Particular versionIRIs such as `http://purl.org/pav/2.3` can be used by clients to force `owl:imports` of a particular ontology version - note however that all terms are defined directly in the `http://purl.org/pav/` namespace, e.g. the term `http://purl.org/pav/version`
+
