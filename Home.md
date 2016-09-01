@@ -24,7 +24,7 @@ PAV is a lightweight ontology for tracking **Provenance, Authoring and Versionin
 
 ## Overview ##
 
-![http://pav-ontology.googlecode.com/svn/tags/2.1.1/images/pav-overview-755px.png](http://pav-ontology.googlecode.com/svn/tags/2.1.1/images/pav-overview-755px.png)
+![https://github.com/pav-ontology/pav/blob/2.3.1/images/pav-overview-755px.png](https://github.com/pav-ontology/pav/blob/2.3.1/images/pav-overview-755px.png)
 
 PAV supplies terms for distinguishing between the different roles of the agents contributing content in current web based systems: contributors, authors, curators and digital artifact creators. The ontology also provides terms for tracking provenance of digital entities that are published on the web and then accessed, transformed and consumed. In order to support broader interoperability, PAV specializes the general purpose [W3C PROV provenance model (PROV-O)](http://www.w3.org/TR/prov-o/).
 
@@ -45,7 +45,7 @@ The goal of PAV is to provide a lightweight, straight forward way to give the es
 
 PAV 2.1 updates PAV 2.0 with PROV-O specializations and more detailed descriptions of the defined terms. Note that PROV-O is not imported directly by this ontology as PAV can be used independent of PROV. PAV 2 is based on PAV 1.2 but in a new namespace ( http://purl.org/pav/ ). Terms compatible with 1.2 are indicated in this ontology using owl:equivalentProperty.
 
-The ontology IRI http://purl.org/pav/ always resolve to the latest version of PAV 2. Particular versionIRIs such as http://purl.org/pav/2.1 can be used by clients to force imports of a particular version - note however that all terms are defined directly in the http://purl.org/pav/ namespace. See [Versions](Versions.md) for details.
+The ontology IRI http://purl.org/pav/ always resolve to the latest version of PAV 2. Particular versionIRIs such as http://purl.org/pav/2.1 can be used by clients to force imports of a particular version - note however that all terms are defined directly in the http://purl.org/pav/ namespace. See [Versions](Versions) for details.
 
 ## Ontology ##
 
