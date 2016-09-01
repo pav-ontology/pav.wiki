@@ -24,7 +24,7 @@ PAV is a lightweight ontology for tracking **Provenance, Authoring and Versionin
 
 ## Overview ##
 
-![PAV overview diagram](https://github.com/pav-ontology/pav/blob/2.3.1/images/pav-overview.png)
+[![PAV overview diagram](https://cdn.rawgit.com/pav-ontology/pav/2.3.1/images/pav-overview.svg)](https://github.com/pav-ontology/pav/tree/2.3.1/images)
 
 PAV supplies terms for distinguishing between the different roles of the agents contributing content in current web based systems: contributors, authors, curators and digital artifact creators. The ontology also provides terms for tracking provenance of digital entities that are published on the web and then accessed, transformed and consumed. In order to support broader interoperability, PAV specializes the general purpose [W3C PROV provenance model (PROV-O)](http://www.w3.org/TR/prov-o/).
 
