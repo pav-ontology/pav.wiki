@@ -19,8 +19,9 @@ PAV is a lightweight ontology for tracking **Provenance, Authoring and Versionin
   * [PAV Ontology](http://purl.org/pav): http://purl.org/pav
   * [PAV documentation](http://purl.org/pav/html): http://purl.org/pav/html
   * PAV paper: [doi:10.1186/2041-1480-4-37](http://dx.doi.org/10.1186/2041-1480-4-37)
-  * [Versions](Versions.md)
+  * [Versions of PAV](Versions)
   * Support: [GitHub issues](https://github.com/pav-ontology/pav/issues), [PAV Google Group](https://groups.google.com/d/forum/pav-ontology)
+  * Blog: [Practical Provenance](http://practicalprovenance.wordpress.com/) (Examples and further details)
 
 ## Overview ##
 
@@ -43,9 +44,14 @@ The goal of PAV is to provide a lightweight, straight forward way to give the es
 
 ## Versions ##
 
-PAV 2.1 updates PAV 2.0 with PROV-O specializations and more detailed descriptions of the defined terms. Note that PROV-O is not imported directly by this ontology as PAV can be used independent of PROV. PAV 2 is based on PAV 1.2 but in a new namespace ( http://purl.org/pav/ ). Terms compatible with 1.2 are indicated in this ontology using owl:equivalentProperty.
+See [Versions](Versions) for details.
 
-The ontology IRI http://purl.org/pav/ always resolve to the latest version of PAV 2. Particular versionIRIs such as http://purl.org/pav/2.1 can be used by clients to force imports of a particular version - note however that all terms are defined directly in the http://purl.org/pav/ namespace. See [Versions](Versions) for details.
+PAV 2.3 updates PAV 2.2 with [additional versioning properties](https://practicalprovenance.wordpress.com/2016/05/07/tracking-versions-with-pav/).
+
+PAV 2 is based on PAV 1.2 but in a new namespace ( http://purl.org/pav/ ). Terms that are backwards-compatible with 1.2 are indicated in the PAV 2.x ontology using `owl:equivalentProperty`.
+
+The ontology IRI `http://purl.org/pav/` always resolve to the latest version of PAV 2. Particular versionIRIs such as `http://purl.org/pav/2.3` can be used by clients to force `owl:imports` of a particular ontology version - note however that all terms are defined directly in the `http://purl.org/pav/` namespace, e.g. the term `http://purl.org/pav/version`
+
 
 ## Ontology ##
 
